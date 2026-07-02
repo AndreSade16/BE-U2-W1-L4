@@ -36,8 +36,8 @@ public class Runner implements CommandLineRunner {
             System.out.println(ex.getMessage());
         }
         try {
-            pizzaService.saveNewPizza("Hawaiian", List.of());
-        } catch (ToppingNameAlreadyInUseException ex) {
+            pizzaService.saveNewPizza("Salami", List.of("salami"));
+        } catch (RuntimeException ex) {
             System.out.println(ex.getMessage());
         }
     }
